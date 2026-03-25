@@ -1,0 +1,331 @@
+/* ========================
+   Reset básico
+======================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background-color: #f0f8ff;
+  color: #333;
+}
+
+/* ========================
+   HEADER
+======================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(0, 180, 216, 0.9);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 999;
+}
+
+header .logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: white;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  color: #ffdd00;
+}
+
+/* ========================
+   HERO
+======================== */
+.hero {
+  height: 100vh;
+  background: url('imagenes/playa_hero.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding-top: 80px;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.4);
+  color: white;
+  text-align: center;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+}
+
+.hero button {
+  padding: 15px 30px;
+  background: linear-gradient(45deg,#00b4d8,#0096c7);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+}
+
+/* ========================
+   DESTINOS
+======================== */
+#destinos {
+  padding: 100px 50px 50px;
+  text-align: center;
+}
+
+#destinos h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #0096c7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card .info {
+  padding: 20px;
+  text-align: center;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #0077b6;
+}
+
+.card p {
+  margin-bottom: 5px;
+}
+
+.card .precio {
+  font-weight: 700;
+  color: #00b4d8;
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: linear-gradient(45deg,#00b4d8,#0096c7);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.card button:hover {
+  transform: scale(1.05);
+}
+
+/* ========================
+   FORMULARIO
+======================== */
+#reserva {
+  padding: 80px 20px;
+}
+
+#reserva h2 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+}
+
+#reserva form input,
+#reserva form button {
+  font-size: 1rem;
+}
+
+/* ========================
+   TESTIMONIOS
+======================== */
+#testimonios {
+  padding: 80px 50px;
+  background: #e0f7fa;
+}
+
+#testimonios h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #0096c7;
+  margin-bottom: 50px;
+}
+
+.testimonios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 30px;
+}
+
+.review {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.review p {
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+/* ========================
+   GALERÍA
+======================== */
+#galeria {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+#galeria h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #0096c7;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 20px;
+}
+
+.galeria-grid img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.galeria-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* ========================
+   CONTACTO
+======================== */
+#contacto {
+  padding: 80px 50px;
+  background: #00b4d8;
+  color: white;
+  text-align: center;
+}
+
+#contacto a {
+  color: #ffdd00;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ========================
+   WhatsApp flotante
+======================== */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  border-radius: 50%;
+  font-size: 2rem;
+  padding: 15px;
+  text-align: center;
+  z-index: 1000;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.whatsapp:hover {
+  transform: scale(1.2);
+}
+
+/* ========================
+   RESPONSIVE
+======================== */
+@media(max-width:768px){
+  header {
+    padding: 15px 20px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .grid {
+    gap: 20px;
+  }
+
+  #reserva div {
+    padding: 30px;
+  }
+}
+/* Opiniones estilo slider */
+.review-card {
+  background: #00b4d8;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+.review-card:hover { transform: translateY(-5px); }
+.review-card p { font-size: 0.95rem; margin: 10px 0; }
+.review-card strong { font-size: 0.9rem; color: #ffd166; }
+.avatar { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-bottom: 10px; }
