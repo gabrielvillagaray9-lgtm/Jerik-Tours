@@ -1,4 +1,4 @@
-<?php echo "PRUEBA"; ?>
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
